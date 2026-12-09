@@ -1,0 +1,29 @@
+#crop
+
+# camera_roi:
+#   t: 0.1666666666
+#   b: 0.75
+#   l: 0.
+#   r: 1.
+
+camera_roi:
+  t: 0.
+  b: 1.
+  l: 0.
+  r: 1.
+
+
+path_onnx: "./onnx_models/multihead_fusion_tlr_fixed.onnx"
+path_gt: "./eval_files/ground_truth.txt"
+
+
+#resize
+img_scale:
+  - 1600
+  - 896
+
+actual_scale:
+  - 1600
+  - 900
+
+mask_downscale: 8
